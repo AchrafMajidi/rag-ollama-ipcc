@@ -1,0 +1,10 @@
+langchain
+chromadb
+unstructured
+fastapi
+uvicorn[standard]
+python-multipart
+PyPDF2
+tiktoken
+streamlit
+langchain-ollama

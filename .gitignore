@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# VSCode
+.vscode/
+
+# Data and artifacts
+data/
+chunks/
+vectordb/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
